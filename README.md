@@ -9,7 +9,7 @@ Currently, this is only the preamble for a thesis.
 
 #preamble(
   "How Typst Changed the World",
-  "Max Mustermann",
+  "Mika Mustermensch",
   123456,
   "Be Treuer",
   "Prof. Dr. Erst Prüfer",
